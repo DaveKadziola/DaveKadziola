@@ -13,7 +13,7 @@ and checks that answer "inconclusive" instead of guessing.
 
 | Folder | What it shows |
 | --- | --- |
-| [**How I work with AI agents**](https://github.com/DaveKadziola/ai-engineering-showcase/tree/main/ai-workflow) | Rules agents read first, DEV vs production, self-hosted CI, release gates, AI cost limits |
+| [**How I work with AI agents**](https://github.com/DaveKadziola/ai-engineering-showcase/tree/main/ai-workflow) | A shared knowledge base with rules, roles and skills; a coordinator, parallel threads and independent reviewer agents; release gates and AI cost limits |
 | [**Home platform**](https://github.com/DaveKadziola/ai-engineering-showcase/tree/main/homelab) | Infrastructure as code with an interactive map; backups proved by a monthly restore |
 | [**Grocery**](https://github.com/DaveKadziola/ai-engineering-showcase/tree/main/grocery) | A voice assistant and an MCP server in a real app, measured on every release |
 | [**Distill**](https://github.com/DaveKadziola/ai-engineering-showcase/tree/main/distill) | Long videos and articles into notes with citations, fact-checks and a cost register |
