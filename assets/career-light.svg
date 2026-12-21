@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<style>.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}@keyframes spin{to{transform:rotate(360deg)}}.spin{transform-box:fill-box;transform-origin:center;animation:spin 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-20}}.flow{animation:flow 1.2s linear infinite}@media (prefers-reduced-motion:reduce){.spin,.flow{animation:none}}</style>
+<rect x="0.5" y="0.5" width="879" height="399" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 12.5a12 12 0 0 1 12-12h855a12 12 0 0 1 12 12v40h-879z" fill="#f6f8fa"/>
+<line x1="0" y1="52.5" x2="880" y2="52.5" stroke="#d0d7de"/>
+<circle cx="28" cy="27" r="8" fill="none" stroke="#9a6700" stroke-width="2.5" stroke-dasharray="30 20" class="spin"/>
+<text x="46" y="32" font-size="15" fill="#1f2328" font-weight="600">career.yml</text>
+<text x="136" y="32" font-size="14" fill="#59636e">· run #2026 · branch <tspan class="mono" fill="#0969da">main</tspan> · in progress</text>
+<text x="856" y="32" font-size="13" fill="#59636e" text-anchor="end" class="mono">github.com/DaveKadziola</text>
+<text x="32" y="98" font-size="30" font-weight="700" fill="#1f2328">Dawid Kądzioła</text>
+<text x="32" y="128" font-size="18" fill="#1f2328">AI Automation &amp; Implementation Engineer</text>
+<text x="32" y="154" font-size="14.5" fill="#59636e">Automate the process <tspan fill="#0969da">→</tspan> verify the result <tspan fill="#0969da">→</tspan> bring the team along</text>
+<rect x="32.5" y="190.5" width="146" height="112" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="54.0" cy="218" r="9" fill="#1a7f37"/><path d="M49.5 218 l3 3 l6 -6.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70.0" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">mainframe</text>
+<text x="70.0" y="242" font-size="12" fill="#59636e">5y+</text>
+<text x="48.0" y="270" font-size="13" fill="#1f2328">COBOL · DB2 · JCL</text>
+<text x="48.0" y="288" font-size="13" fill="#1f2328">z/OS · CICS · MQ</text>
+<line x1="178.0" y1="218" x2="195.5" y2="218" stroke="#d0d7de" stroke-width="2"/>
+<rect x="196.0" y="190.5" width="146" height="112" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="217.5" cy="218" r="9" fill="#1a7f37"/><path d="M213.0 218 l3 3 l6 -6.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="233.5" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">devops</text>
+<text x="233.5" y="242" font-size="12" fill="#59636e">since 2021</text>
+<text x="211.5" y="270" font-size="13" fill="#1f2328">Terraform · Ansible</text>
+<text x="211.5" y="288" font-size="13" fill="#1f2328">Jenkins · GitLab CI</text>
+<line x1="341.5" y1="218" x2="359.0" y2="218" stroke="#d0d7de" stroke-width="2"/>
+<rect x="359.5" y="190.5" width="146" height="112" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="381.0" cy="218" r="9" fill="#1a7f37"/><path d="M376.5 218 l3 3 l6 -6.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="397.0" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">modernize</text>
+<text x="397.0" y="242" font-size="12" fill="#59636e">since 2025</text>
+<text x="375.0" y="270" font-size="13" fill="#1f2328">COBOL → Java</text>
+<text x="375.0" y="288" font-size="13" fill="#1f2328">DB2 → PostgreSQL</text>
+<line x1="505.0" y1="218" x2="522.5" y2="218" stroke="#d0d7de" stroke-width="2"/>
+<rect x="523.0" y="190.5" width="146" height="112" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="544.5" cy="218" r="9" fill="#1a7f37"/><path d="M540.0 218 l3 3 l6 -6.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560.5" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">ai-agents</text>
+<text x="560.5" y="242" font-size="12" fill="#59636e">since 2026</text>
+<text x="538.5" y="270" font-size="13" fill="#1f2328">multi-agent · MCP</text>
+<text x="538.5" y="288" font-size="13" fill="#1f2328">RAG · evals</text>
+<line x1="668.5" y1="218" x2="686.0" y2="218" stroke="#9a6700" stroke-width="2" class="flow" stroke-dasharray="4 6"/>
+<rect x="686.5" y="190.5" width="146" height="112" rx="9" fill="#f6f8fa" stroke="#9a6700"/>
+<circle cx="708.0" cy="218" r="8" fill="none" stroke="#9a6700" stroke-width="2.5" stroke-dasharray="30 20" class="spin"/>
+<text x="724.0" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">next</text>
+<text x="724.0" y="242" font-size="12" fill="#9a6700">running</text>
+<text x="702.0" y="270" font-size="13" fill="#1f2328">AI automation &amp;</text>
+<text x="702.0" y="288" font-size="13" fill="#1f2328">implementation roles</text>
+<text x="32" y="332" font-size="12.5" fill="#59636e" letter-spacing="0.4">ARTIFACTS</text>
+<rect x="32.0" y="344" width="265.3" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="46.0" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">homelab</tspan><tspan fill="#1f2328">  143 releases, proven restores</tspan></text>
+<rect x="307.3" y="344" width="265.3" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="321.3" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">grocery</tspan><tspan fill="#1f2328">  voice AI at $0.0036 / turn</tspan></text>
+<rect x="582.7" y="344" width="265.3" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="596.7" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">distill</tspan><tspan fill="#1f2328">  videos → notes with citations</tspan></text>
+</svg>
