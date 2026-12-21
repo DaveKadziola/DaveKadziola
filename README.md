@@ -23,8 +23,10 @@ and checks that answer "inconclusive" instead of guessing.
 path, and publishing them would hand out a map for an attack. The showcase explains the same work
 without those details.
 
-**Stack:** Claude Code · MCP · RAG · LLM evals · Python · GitHub Actions · Jenkins · Terraform ·
-Ansible · Docker · Proxmox · AWS · Azure · COBOL · DB2 · JCL · z/OS · Java · PostgreSQL
+**Stack:** Claude Code · MCP · RAG · LLM evals · Python · Bash · GitHub Actions · GitLab CI · Jenkins ·
+Terraform · Ansible · Docker · Proxmox · AWS · Azure · COBOL · DB2 · JCL · z/OS · Java · PostgreSQL
+
+**Certificates:** AWS Blu Age Modernize Black Belt (Level 3) · AI_devs 4: Builders
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/dawidkadziola) · a live demo of the voice
 assistant and the MCP connector on request.

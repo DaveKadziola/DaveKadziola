@@ -46,9 +46,9 @@
 <text x="702.0" y="288" font-size="13" fill="#1f2328">implementation roles</text>
 <text x="32" y="332" font-size="12.5" fill="#59636e" letter-spacing="0.4">ARTIFACTS</text>
 <rect x="32.0" y="344" width="265.3" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/>
-<text x="46.0" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">homelab</tspan><tspan fill="#1f2328">  143 releases, proven restores</tspan></text>
+<text x="46.0" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">homelab</tspan><tspan fill="#1f2328">  140+ releases, restores proven</tspan></text>
 <rect x="307.3" y="344" width="265.3" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/>
-<text x="321.3" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">grocery</tspan><tspan fill="#1f2328">  voice AI at $0.0036 / turn</tspan></text>
+<text x="321.3" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">grocery</tspan><tspan fill="#1f2328">  voice AI + MCP, $0.0036/turn</tspan></text>
 <rect x="582.7" y="344" width="265.3" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/>
-<text x="596.7" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">distill</tspan><tspan fill="#1f2328">  videos → notes with citations</tspan></text>
+<text x="596.7" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">distill</tspan><tspan fill="#1f2328">  cited notes in 3 languages</tspan></text>
 </svg>
