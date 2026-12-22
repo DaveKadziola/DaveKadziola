@@ -6,9 +6,9 @@ THEMES = {
 JOBS = [
  ('mainframe', '5y+', ['COBOL · DB2 · JCL', 'z/OS · CICS · MQ'], 'ok'),
  ('devops', 'since 2021', ['Terraform · Ansible', 'Jenkins · GitLab CI'], 'ok'),
- ('modernize', 'since 2025', ['COBOL → Java', 'DB2 → PostgreSQL'], 'ok'),
+ ('modernize', 'since 2025', ['COBOL → Java', 'DB2/IDMS → Postgres'], 'ok'),
  ('ai-agents', 'since 2026', ['multi-agent · MCP', 'RAG · evals'], 'ok'),
- ('next', 'running', ['AI automation &', 'implementation roles'], 'run'),
+ ('next', 'running', ['modernization &', 'AI automation roles'], 'run'),
 ]
 def card(t):
     W, H = 880, 400
@@ -27,8 +27,8 @@ def card(t):
          f'<text x="{W-24}" y="32" font-size="13" fill="{t["mute"]}" text-anchor="end" class="mono">github.com/DaveKadziola</text>',
          # title
          f'<text x="32" y="98" font-size="30" font-weight="700" fill="{t["ink"]}">Dawid Kądzioła</text>',
-         f'<text x="32" y="128" font-size="18" fill="{t["ink"]}">AI Automation &amp; Implementation Engineer</text>',
-         f'<text x="32" y="154" font-size="14.5" fill="{t["mute"]}">Automate the process <tspan fill="{t["acc"]}">→</tspan> verify the result <tspan fill="{t["acc"]}">→</tspan> bring the team along</text>',
+         f'<text x="32" y="128" font-size="18" fill="{t["ink"]}">Mainframe Modernization &amp; AI Automation Engineer</text>',
+         f'<text x="32" y="154" font-size="14.5" fill="{t["mute"]}">COBOL → Java &amp; cloud <tspan fill="{t["acc"]}">·</tspan> automation you can verify <tspan fill="{t["acc"]}">·</tspan> AI agents for the team</text>',
     ]
     # job graph
     bw, bh, gap, x0, y0 = 146, 112, 17.5, 32, 190

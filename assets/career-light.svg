@@ -8,8 +8,8 @@
 <text x="136" y="32" font-size="14" fill="#59636e">· run #2026 · branch <tspan class="mono" fill="#0969da">main</tspan> · in progress</text>
 <text x="856" y="32" font-size="13" fill="#59636e" text-anchor="end" class="mono">github.com/DaveKadziola</text>
 <text x="32" y="98" font-size="30" font-weight="700" fill="#1f2328">Dawid Kądzioła</text>
-<text x="32" y="128" font-size="18" fill="#1f2328">AI Automation &amp; Implementation Engineer</text>
-<text x="32" y="154" font-size="14.5" fill="#59636e">Automate the process <tspan fill="#0969da">→</tspan> verify the result <tspan fill="#0969da">→</tspan> bring the team along</text>
+<text x="32" y="128" font-size="18" fill="#1f2328">Mainframe Modernization &amp; AI Automation Engineer</text>
+<text x="32" y="154" font-size="14.5" fill="#59636e">COBOL → Java &amp; cloud <tspan fill="#0969da">·</tspan> automation you can verify <tspan fill="#0969da">·</tspan> AI agents for the team</text>
 <rect x="32.5" y="190.5" width="146" height="112" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="54.0" cy="218" r="9" fill="#1a7f37"/><path d="M49.5 218 l3 3 l6 -6.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="70.0" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">mainframe</text>
@@ -29,7 +29,7 @@
 <text x="397.0" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">modernize</text>
 <text x="397.0" y="242" font-size="12" fill="#59636e">since 2025</text>
 <text x="375.0" y="270" font-size="13" fill="#1f2328">COBOL → Java</text>
-<text x="375.0" y="288" font-size="13" fill="#1f2328">DB2 → PostgreSQL</text>
+<text x="375.0" y="288" font-size="13" fill="#1f2328">DB2/IDMS → Postgres</text>
 <line x1="505.0" y1="218" x2="522.5" y2="218" stroke="#d0d7de" stroke-width="2"/>
 <rect x="523.0" y="190.5" width="146" height="112" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="544.5" cy="218" r="9" fill="#1a7f37"/><path d="M540.0 218 l3 3 l6 -6.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -42,8 +42,8 @@
 <circle cx="708.0" cy="218" r="8" fill="none" stroke="#9a6700" stroke-width="2.5" stroke-dasharray="30 20" class="spin"/>
 <text x="724.0" y="223" font-size="15" font-weight="600" fill="#1f2328" class="mono">next</text>
 <text x="724.0" y="242" font-size="12" fill="#9a6700">running</text>
-<text x="702.0" y="270" font-size="13" fill="#1f2328">AI automation &amp;</text>
-<text x="702.0" y="288" font-size="13" fill="#1f2328">implementation roles</text>
+<text x="702.0" y="270" font-size="13" fill="#1f2328">modernization &amp;</text>
+<text x="702.0" y="288" font-size="13" fill="#1f2328">AI automation roles</text>
 <text x="32" y="332" font-size="12.5" fill="#59636e" letter-spacing="0.4">ARTIFACTS</text>
 <rect x="32.0" y="344" width="265.3" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/>
 <text x="46.0" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#0969da">homelab</tspan><tspan fill="#1f2328">  140+ releases, restores proven</tspan></text>
