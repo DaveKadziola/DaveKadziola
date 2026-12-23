@@ -46,9 +46,9 @@
 <text x="702.0" y="288" font-size="13" fill="#e6edf3">AI automation roles</text>
 <text x="32" y="332" font-size="12.5" fill="#8b949e" letter-spacing="0.4">ARTIFACTS</text>
 <rect x="32.0" y="344" width="265.3" height="30" rx="15" fill="#21262d" stroke="#30363d"/>
-<text x="46.0" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#58a6ff">homelab</tspan><tspan fill="#e6edf3">  140+ releases, restores proven</tspan></text>
+<text x="46.0" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#58a6ff">homelab</tspan><tspan fill="#e6edf3">  150+ releases, restores proven</tspan></text>
 <rect x="307.3" y="344" width="265.3" height="30" rx="15" fill="#21262d" stroke="#30363d"/>
-<text x="321.3" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#58a6ff">grocery</tspan><tspan fill="#e6edf3">  voice AI + MCP, $0.0036/turn</tspan></text>
+<text x="321.3" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#58a6ff">grocery</tspan><tspan fill="#e6edf3">  voice AI + MCP, $0.005/turn</tspan></text>
 <rect x="582.7" y="344" width="265.3" height="30" rx="15" fill="#21262d" stroke="#30363d"/>
 <text x="596.7" y="364" font-size="13"><tspan class="mono" font-weight="600" fill="#58a6ff">distill</tspan><tspan fill="#e6edf3">  cited notes in 3 languages</tspan></text>
 </svg>

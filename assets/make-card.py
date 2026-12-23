@@ -51,7 +51,7 @@ def card(t):
     # artifacts strip
     ay = 332
     o.append(f'<text x="32" y="{ay}" font-size="12.5" fill="{t["mute"]}" letter-spacing="0.4">ARTIFACTS</text>')
-    arts = [('homelab', '140+ releases, restores proven'), ('grocery', 'voice AI + MCP, $0.0036/turn'), ('distill', 'cited notes in 3 languages')]
+    arts = [('homelab', '150+ releases, restores proven'), ('grocery', 'voice AI + MCP, $0.005/turn'), ('distill', 'cited notes in 3 languages')]
     cw = (W - 64 - 20) / 3
     for i, (name, desc) in enumerate(arts):
         x = 32 + i * (cw + 10)
